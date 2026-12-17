@@ -1,0 +1,16 @@
+{
+  "command": "dev",
+  "root": "/workspace",
+  "configFile": null,
+  "mode": "development",
+  "pid": 6105,
+  "startTime": "linux:1797489861:191072",
+  "urls": {
+    "local": [
+      "http://localhost:5174/"
+    ],
+    "network": [
+      "http://10.120.8.11:5174/"
+    ]
+  }
+}
